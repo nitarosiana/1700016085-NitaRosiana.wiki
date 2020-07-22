@@ -39,3 +39,10 @@ Banyak sekali tools yang bisa digunakan untuk data visualization, berikut bebera
 * Polymaps
 * Seaborn
 * Matplotlib
+
+## Manfaat visualisasi data
+* Membawa Wawasan Lebih Cepat
+* Membuat Keputusan yang Lebih Cerdas dan Lebih Cepat
+* Memberdayakan orang dengan Advanced Analytics
+* Meningkatkan Nilai Produk atau Jasa
+* Meluangkan Lebih Sedikit Waktu untuk Permintaan Analisis Kustom
