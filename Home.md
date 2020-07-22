@@ -18,11 +18,11 @@ Sekarang saatnya kita mengenal jenis jenisnya, karena setiap kasus memerlukan ca
 * Frame Diagram
 
 ## Poin Penting Dalam Visualisasi Data
-* Tampilannya menarik
-* Scalable
-* Informasinya valid
-* accessable
-* terupdate
+1. Tampilannya menarik
+1. Scalable
+1. Informasinya valid
+1. Accessable
+1. Terupdate
 
 ## Tools visualisasi data
 Banyak sekali tools yang bisa digunakan untuk data visualization, berikut beberapa diantaranya:
@@ -41,8 +41,8 @@ Banyak sekali tools yang bisa digunakan untuk data visualization, berikut bebera
 * Matplotlib
 
 ## Manfaat visualisasi data
-* Membawa Wawasan Lebih Cepat
-* Membuat Keputusan yang Lebih Cerdas dan Lebih Cepat
-* Memberdayakan orang dengan Advanced Analytics
-* Meningkatkan Nilai Produk atau Jasa
-* Meluangkan Lebih Sedikit Waktu untuk Permintaan Analisis Kustom
+1. Membawa Wawasan Lebih Cepat
+1. Membuat Keputusan yang Lebih Cerdas dan Lebih Cepat
+1. Memberdayakan orang dengan Advanced Analytics
+1. Meningkatkan Nilai Produk atau Jasa
+1. Meluangkan Lebih Sedikit Waktu untuk Permintaan Analisis Kustom
