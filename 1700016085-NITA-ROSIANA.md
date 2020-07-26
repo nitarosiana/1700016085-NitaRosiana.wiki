@@ -57,3 +57,4 @@ Tahapan yang dapat kita lakukan adalah sebagi berikut:
 
 ## Visualisasi Informasi Berbasis Web
 Langkah pertama yang harus dilakukan adalah meng clone dari sumber data https://github.com/whoisarvian/maplinker.github.io.git. Clone pada folder C:\xampp\htdocs
+
