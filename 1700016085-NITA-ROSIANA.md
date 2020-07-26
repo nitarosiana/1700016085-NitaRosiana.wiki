@@ -56,3 +56,4 @@ Tahapan yang dapat kita lakukan adalah sebagi berikut:
 1. Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari setiap visualisasi pada layar utama visualisasi agar pengguna dapat menerima sejumlah besar informasi sekaligus.
 
 ## Visualisasi Informasi Berbasis Web
+Langkah pertama yang harus dilakukan adalah meng clone dari sumber data https://github.com/whoisarvian/maplinker.github.io.git. Clone pada folder C:\xampp\htdocs
