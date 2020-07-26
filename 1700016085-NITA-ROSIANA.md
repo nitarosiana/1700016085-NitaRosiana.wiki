@@ -73,6 +73,7 @@ Kemudian simpan dan buka di http://localhost/maplinker.github.io/ dan lihat hasi
 
 Jika sukses, akan muncul gambar sesuai data yang telah diisi
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/6.PNG)
+
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/7.PNG)
 
 Setelah itu git pull dulu sebelum di push ke master di github
