@@ -62,6 +62,8 @@ Langkah pertama yang harus dilakukan adalah meng clone dari sumber data https://
 
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/2.PNG)
 
+![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/3.PNG)
+
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/4.PNG)
 
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/5.PNG)
