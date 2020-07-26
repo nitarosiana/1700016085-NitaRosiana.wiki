@@ -57,21 +57,25 @@ Tahapan yang dapat kita lakukan adalah sebagi berikut:
 
 ## Visualisasi Informasi Berbasis Web
 Langkah pertama yang harus dilakukan adalah meng clone dari sumber data https://github.com/whoisarvian/maplinker.github.io.git. Clone pada folder C:\xampp\htdocs
-
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/1.PNG)
 
+Setelah itu jalankan server Apache dan MySql di xampp
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/2.PNG)
 
+Git pull terlebih dahulu untuk mengetahui apakah ada data yang dipdate atau tidak
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/3.PNG)
 
+Lalu edit file data.json sesuai provinsi yang dinginkan (Sulawesi Tengah)
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/4.PNG)
 
+Kemudian simpan dan buka di http://localhost/maplinker.github.io/ dan lihat hasilnya
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/5.PNG)
 
+Jika sukses, akan muncul gambar sesuai data yang telah diisi
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/6.PNG)
-
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/7.PNG)
 
+Setelah itu git pull dulu sebelum di push ke master di github
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/3.PNG)
 
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/8.PNG)
