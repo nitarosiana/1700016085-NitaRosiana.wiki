@@ -81,6 +81,7 @@ Setelah itu git pull dulu sebelum di push ke master di github
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/3.PNG)
 
 Lalu update hasilnya dengan mengetikkan perintah git add . -> git commit -m "upadate sulawesi tengah" -> git push origin master
+
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/9.PNG)
 
 Lihat hasil nya di https://whoisarvian.github.io/maplinker.github.io/
