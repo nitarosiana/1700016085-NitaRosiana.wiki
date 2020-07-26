@@ -62,7 +62,7 @@ Langkah pertama yang harus dilakukan adalah meng clone dari sumber data https://
 Setelah itu jalankan server Apache dan MySql di xampp
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/2.PNG)
 
-Git pull terlebih dahulu untuk mengetahui apakah ada data yang dipdate atau tidak
+Git pull terlebih dahulu untuk mengetahui apakah ada data yang diupdate atau tidak
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/3.PNG)
 
 Lalu edit file data.json sesuai provinsi yang dinginkan (Sulawesi Tengah)
@@ -80,4 +80,7 @@ Jika sukses, akan muncul gambar sesuai data yang telah diisi
 Setelah itu git pull dulu sebelum di push ke master di github
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/3.PNG)
 
+Lalu update hasilnya dengan mengetikkan perintah git add . -> git commit -m "upadate sulawesi tengah" -> git push origin master
+
+Lihat hasil nya di https://whoisarvian.github.io/maplinker.github.io/
 ![](https://github.com/nitarosiana/DokumentasiKP/blob/master/docs%20visin/8.PNG)
